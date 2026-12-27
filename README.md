@@ -15,7 +15,7 @@
 
 *Píldora informativa interactiva sobre la barra de estado para Android con cascada de 3 planos con física elástica, detección inteligente de códigos OTP, controles multimedia universales y eventos del sistema en tiempo real — sin permiso de Internet.*
 
-[**⬇️ Descargar última Beta (APK)**](https://github.com/DanyMaxTellez/Pildora-Bro/releases/latest) · [**🔒 Política de Privacidad**](PRIVACY.md) · [**📋 Historial de Cambios**](CHANGELOG.md) · [**🐞 Reportar un error**](https://github.com/DanyMaxTellez/Pildora-Bro/issues/new/choose)
+[**⬇️ Descargar última Beta (APK)**](https://github.com/DanyMaxTellez/Pildora-Bro/releases) · [**🔒 Política de Privacidad**](PRIVACY.md) · [**📋 Historial de Cambios**](CHANGELOG.md) · [**🐞 Reportar un error**](https://github.com/DanyMaxTellez/Pildora-Bro/issues/new/choose)
 
 </div>
 
@@ -45,16 +45,16 @@
   - **Deslizar hacia abajo:** pasa a la siguiente tarjeta con animación elástica (`SpringAnimation`).
   - **Deslizar a izquierda o derecha:** descarta la notificación y sincroniza con el panel de Android.
   - **Tocar dentro de la tarjeta:** abre la app original; **deslizar arriba o tocar fuera** compacta de nuevo a la píldora.
-- **Prioridad inteligente y orden 1:1 del panel:**
-  - Prioriza primero **Actividades en Vivo** (viajes, llamadas, navegación, cronómetros y progreso activo), luego el **Reproductor multimedia activo**, y debajo las notificaciones normales en el orden exacto de Android.
+- **Prioridad inteligente en vivo y por llegada:**
+  - Prioriza siempre en primer plano **Actividades en Vivo** (llamadas, navegación, temporizadores, alarmas y descargas con progreso) y el **Reproductor multimedia activo**; cuando no hay eventos en vivo, muestra siempre la notificación más reciente primero.
 - **Detección inteligente de códigos OTP:**
   - Detecta códigos de verificación (4–8 dígitos) en SMS/mensajes y añade un botón directo de copia con confirmación verde en la píldora y auto-descarte opcional.
 - **Reproductor multimedia universal:**
   - Muestra la carátula circular en la píldora y controles **Anterior / Play-Pausa / Siguiente** directamente en la tarjeta expandida.
 - **Eventos del sistema en tiempo real (3–4 s):**
   - Avisos animados breves para desbloqueo / fallo biométrico, carga normal/inalámbrica, 100 % y batería baja, audio cableado/Bluetooth, silencio/vibración/sonido, linterna, Wi-Fi / sin red, ahorro de energía, hotspot y OTP copiado.
-- **Personalización completa (`Diseño`) y filtro por app (`Alertas`):**
-  - Presets rápidos (`Izquierda`, `Centro`, `Derecha`) + ajuste fino `X / Y` en `dp`.
+- **Personalización completa (`Diseño`), alineación dinámica con el reloj y filtro por app (`Alertas`):**
+  - Presets rápidos (`Izquierda`, `Centro`, `Derecha`) + ajuste fino `X / Y` en `dp`, con adaptación automática al ancho de la hora (`12 h / 24 h`, `3` o `4` dígitos) para no tapar nunca el reloj de la barra de estado.
   - Visibilidad configurable en **solo vertical**, **pantalla de bloqueo** y **Always On Display (AOD)**.
   - Buscador y filtro completo de apps de usuario (activas por defecto) y apps del sistema (desactivadas por defecto).
   - **Quick Tile** en Ajustes Rápidos para activar o pausar con un toque.
@@ -65,7 +65,7 @@
 
 **Píldora Bro** (`com.danymaxapps.pildorabro`) is a lightweight (**~1.8 MB**), 100% offline interactive status-bar notification pill for Android 7.0+ (API 24+):
 - **3-layer elastic card cascade** in **Dynamic** and **AMOLED Black** styles (swipe down to cycle, swipe left/right to dismiss, tap to open, swipe up to collapse).
-- **Smart priority deck:** Live Activities first, Universal Media Player second, regular notifications in exact Android ranking order.
+- **Smart live & recency priority:** Live Activities & Universal Media Player stay in the foreground; regular notifications sort by newest arrival first, with dynamic status-bar clock clearance (`12h/24h`, 3 or 4 digits).
 - **Smart OTP detection** with 1-tap copy and optional auto-dismiss.
 - **Real-time system events** (unlock/biometric, charging/100%/low battery, wired/Bluetooth audio, ringer mode, flashlight, Wi-Fi/offline, power saver, hotspot, OTP copied).
 - **Zero Internet permission:** all processing stays strictly on-device. See [PRIVACY.md](PRIVACY.md).
